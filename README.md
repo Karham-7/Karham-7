@@ -1,16 +1,21 @@
-## Hi there 👋
+# Karham-7
 
-<!--
-**Karham-7/Karham-7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Backend development · Python
 
-Here are some ideas to get you started:
+Разрабатываю backend-приложения на Python и FastAPI. Главный проект — REST API интернет-магазина с PostgreSQL, асинхронным SQLAlchemy, JWT-аутентификацией и Docker Compose.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Основной проект
+
+### [E-commerce API](https://github.com/Karham-7/e-commerce-api)
+
+Backend интернет-магазина: каталог товаров и категорий, корзина, оформление заказов, роли пользователей, миграции Alembic и API-документация.
+
+**Стек:** Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic · Docker Compose · Pytest
+
+## Другой проект
+
+### [Finance Tracker](https://github.com/Karham-7/finance_tracker)
+
+Веб-приложение для учёта кошельков, доходов, расходов и переводов между счетами.
+
+**Стек:** Python · FastAPI · SQLAlchemy · SQLite · Pytest
